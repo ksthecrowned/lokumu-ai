@@ -19,6 +19,11 @@ export function requireEnv(name: string): string {
   return value;
 }
 
+export function optionalEnv(name: string, fallback: string): string {
+  const value = process.env[name]?.trim();
+  return value ? value : fallback;
+}
+
 export function isPaidAutotrainAllowed(): boolean {
   return process.env.HF_AUTOTRAIN_ALLOW_PAID === 'true';
 }
