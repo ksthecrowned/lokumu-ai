@@ -1,0 +1,16 @@
+{
+  "name": "Lokumu AI",
+  "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/start.sh",
+  "terminals": [
+    {
+      "name": "api",
+      "command": "cd lokumu-api && npm run start:dev"
+    },
+    {
+      "name": "web",
+      "command": "cd lokumu-web && npm run dev"
+    }
+  ],
+  "ports": [7000, 7001]
+}
